@@ -1,0 +1,1 @@
+# Vertex AI related utilities (Gemini clients) live here.

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-datasource-loader"
+version = "0.1.0"
+description = "Unified text loader for multiple data sources (txt, pdf, docx, xlsx, images) with optional Gemini integration."
+authors = [
+  { name = "Your Name", email = "you@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "python-docx>=1.0.0",
+  "PyPDF2>=3.0.0",
+  "openpyxl>=3.1.0",
+  "pillow>=9.5.0",
+  "pytesseract>=0.3.10",
+  "google-cloud-aiplatform>=1.60.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0.0",
+  "ruff>=0.4.0",
+]
+
+[project.urls]
+homepage = "https://github.com/your-user/multi-datasource-loader"
